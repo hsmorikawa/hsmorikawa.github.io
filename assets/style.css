@@ -181,6 +181,10 @@ details[open] summary:after{content:"−"}
 }
 @media(max-width:370px){
  .wrap{width:calc(100% - 32px)}
+ header nav{column-gap:8px}
+ header .wordmark{font-size:17px;gap:6px}
+ header .wordmark img{width:30px}
+ .language{padding-inline:9px;gap:5px}
  .main-links{gap:20px}
  .app-copy{padding-inline:18px}
  .state{margin-left:18px}
