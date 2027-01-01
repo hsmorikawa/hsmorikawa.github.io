@@ -110,7 +110,7 @@ details[open] summary:after{content:"−"}
 .answer,.policy{color:#34445d;line-height:1.95}
 .answer{padding:0 24px 27px 0}
 .answer p+p,.policy p+p{margin-top:1em}
-.answer ol{padding-left:1.5em}
+.answer ol,.answer ul{padding-left:1.5em}
 .answer li{padding:.3em 0 .5em .5em}
 .answer li::marker{font-weight:700;color:var(--blue)}
 .policy section{margin-top:30px;padding-top:28px;border-top:1px solid var(--line)}
